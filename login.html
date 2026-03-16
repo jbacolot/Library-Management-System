@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <h2>Library Borrower System</h2>
+
+        <label>Username</label>
+        <input type="text" id="username">
+
+        <label>Password</label>
+        <input type="password" id="password">
+
+        <p id="attemptsText">Attempts left: 5</p>
+
+        <div class="btn-row">
+            <button onclick="login()" id="loginBtn">Login</button>
+            <button type="button" onclick="clearLogin()">Clear</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="myscript/script.js"></script>
+
+</body>
+</html>

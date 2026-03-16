@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="library-layout">
+
+        <div class="card form-card">
+
+            <h2>Library Borrower Form</h2>
+
+            <h3>Book Information</h3>
+
+            <label>Book ID </label>
+            <input type="text" id="bookId">
+
+            <label>Book Title</label>
+            <input type="text" id="bookTitle">
+
+            <label>Author</label>
+            <input type="text" id="author">
+
+            <label>Category</label>
+            <select id="category">
+                <option value="">Select category</option>
+                <option>Programming</option>
+                <option>Math</option>
+                <option>Science</option>
+                <option>History</option>
+            </select>
+
+            <hr>
+
+            <h3>Borrower Information</h3>
+
+            <label>Student / Borrower ID</label>
+            <input type="text" id="borrowerId">
+
+            <label>Borrower Name</label>
+            <input type="text" id="borrowerName">
+
+            <label>Year Level</label>
+            <select id="yearLevel">
+                 <option value="">Select year</option>
+                 <option>1st Year</option>
+                 <option>2nd Year</option>
+                 <option>3rd Year</option>
+                 <option>4th Year</option>
+            </select>
+
+            <label>Gender</label>
+            <div class="radio-group">
+                 <input type="radio" name="gender" value="Male"> Male
+                 <input type="radio" name="gender" value="Female"> Female
+     
+            </div>
+
+            <label>Contact Number</label>
+            <input type="text" id="contact">
+
+            <label>Date Borrowed</label>
+            <input type="date" id="dateBorrowed">
+
+            <label>Return Date</label>
+            <input type="date" id="returnDate">
+
+             <br><br>
+
+            <button onclick="addRecord()">Add Borrower Record</button>
+            <button onclick="clearForm()" class="btn danger">Clear Form</button>
+
+             <hr>
+
+        </div>
+
+        <div class="card light record-card">
+            <h3>Borrowed Books</h3>
+            <div id="output"></div>
+        </div>
+
+    </div>
+
+        
+
+
+<script src="myscript/script.js"></script>
+
+
+</body>
+</html>
